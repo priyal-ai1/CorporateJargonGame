@@ -1,0 +1,302 @@
+[
+  {
+    "jargon": "Let's circle back on this.",
+    "options": [
+      "I am actively ignoring this until next week (or forever).",
+      "Let's schedule a productive brainstorming session.",
+      "We need to walk around the office to think.",
+      "I have a brilliant solution ready right now."
+    ],
+    "answer": 0
+  },
+  {
+    "jargon": "Per my last email...",
+    "options": [
+      "Just a friendly reminder in case you missed it!",
+      "Can you read? Because I literally already answered this.",
+      "My previous email had a typo, sorry!",
+      "Let's print out our emails and frame them."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Let's take this offline.",
+    "options": [
+      "Turn off your Wi-Fi immediately.",
+      "Stop embarrassing us in front of the client; we'll argue later.",
+      "Let's go grab coffee and become best friends.",
+      "This idea is so good it needs a dedicated press release."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "I don't have the bandwidth right now.",
+    "options": [
+      "My home internet router is acting up.",
+      "I am one Slack notification away from quitting.",
+      "I would love to help, send it over!",
+      "We need to upgrade our office IT infrastructure."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Just wanted to bubble this to the top of your inbox.",
+    "options": [
+      "I know you're ghosting me, and I refuse to let you.",
+      "Here is a fun, bubbly update to brighten your day!",
+      "Your email client has a sorting bug.",
+      "No rush at all, reply whenever you feel like it."
+    ],
+    "answer": 0
+  },
+  {
+    "jargon": "We're like a family here.",
+    "options": [
+      "We offer generous paid leave and healthy boundaries.",
+      "We will guilt-trip you into working weekends for no extra pay.",
+      "Everyone gets a free vacation together every summer.",
+      "The CEO will personally cook you dinner."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Let's put a pin in that.",
+    "options": [
+      "Great idea! Let's execute it immediately.",
+      "That idea is terrible and will never be spoken of again.",
+      "Let's print it out for the office corkboard.",
+      "We need to hire a consultant for this."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Quick sync?",
+    "options": [
+      "A 3-minute check-in that ends early.",
+      "A 45-minute unplanned call that could have been a 2-line Slack.",
+      "Let's test if our calendars are synced.",
+      "A surprise announcement about your promotion."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Let's double-click on that.",
+    "options": [
+      "Your mouse is broken.",
+      "I wasn't paying attention; explain it again slower.",
+      "Let's open the file twice.",
+      "I completely agree, let's move on."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Moving forward...",
+    "options": [
+      "You messed up big time, don't ever do it again.",
+      "We are literally walking to another conference room.",
+      "Everything you did was flawless.",
+      "We are launching a time-travel initiative."
+    ],
+    "answer": 0
+  },
+  {
+    "jargon": "This is a great learning opportunity.",
+    "options": [
+      "We're paying for you to attend an executive MBA.",
+      "You're getting zero extra pay for someone else's massive mess.",
+      "You get a paid day off to read books.",
+      "We hired a mentor just for you."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Correct me if I'm wrong...",
+    "options": [
+      "I genuinely value your perspective and might be mistaken.",
+      "I am 100% right and I dare you to challenge me.",
+      "I didn't read the document at all.",
+      "Please grade my work like a teacher."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Let's align on deliverables.",
+    "options": [
+      "Nobody knows who is actually doing the work.",
+      "Let's organize the office supply closet.",
+      "Everyone is crystal clear on their tasks.",
+      "Let's order lunch from the same restaurant."
+    ],
+    "answer": 0
+  },
+  {
+    "jargon": "Looping in [Manager's Name] for visibility.",
+    "options": [
+      "I am officially snitching on you.",
+      "Your manager needs new glasses.",
+      "I want your manager to give you a shoutout!",
+      "Just making sure the CC field isn't lonely."
+    ],
+    "answer": 0
+  },
+  {
+    "jargon": "We need to boil the ocean here.",
+    "options": [
+      "We are pivoting to a marine biology startup.",
+      "We're overcomplicating a ridiculously simple task.",
+      "Let's take a team retreat to the beach.",
+      "We have a very realistic, focused scope."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "I'll play devil's advocate.",
+    "options": [
+      "I am about to destroy your entire presentation for fun.",
+      "I'm dressing up for the office Halloween party.",
+      "I wholeheartedly support your proposal.",
+      "Let's consult the legal department."
+    ],
+    "answer": 0
+  },
+  {
+    "jargon": "Gentle reminder!",
+    "options": [
+      "Take your time, there is absolutely no deadline.",
+      "Do this right now or I will lose my mind.",
+      "Here's a soothing meditation playlist.",
+      "Just checking in on how your weekend was."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Let's leverage our core synergies.",
+    "options": [
+      "I have no idea what I'm saying, I just needed to speak in this meeting.",
+      "Let's merge two specific software databases.",
+      "Everyone gets a 20% bonus this quarter.",
+      "We are cutting down on meetings."
+    ],
+    "answer": 0
+  },
+  {
+    "jargon": "Hard stop at 3:00 PM.",
+    "options": [
+      "I have a critical board meeting at 3:00 PM.",
+      "I am logging off at 2:59 PM to stare at a wall in peace.",
+      "My laptop battery dies at 3:00 PM.",
+      "The office building literally locks its doors at 3:00 PM."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Thanks in advance!",
+    "options": [
+      "You have no choice; you are doing this.",
+      "I really appreciate it if you have time, no pressure!",
+      "I'm thanking you for something you did last month.",
+      "I sent you a gift card already."
+    ],
+    "answer": 0
+  },
+  {
+    "jargon": "We're building the plane while flying it.",
+    "options": [
+      "We are an innovative aerospace engineering team.",
+      "There is zero plan and everything is actively on fire.",
+      "Our launch timeline is super well-organized.",
+      "We're booking business class flights for the team."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Let's grab some low-hanging fruit.",
+    "options": [
+      "There are free apples in the pantry.",
+      "Let's do the easiest possible task so it looks like we worked.",
+      "Let's tackle the hardest engineering problem first.",
+      "We're starting a company garden."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Hope this email finds you well.",
+    "options": [
+      "I genuinely care about your emotional well-being.",
+      "I hope this email doesn't find you at all, yet here we are.",
+      "I'm checking if your email address still works.",
+      "Wishing you a relaxing, stress-free week!"
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Let's keep it high-level.",
+    "options": [
+      "Please don't ask me details, because I don't know them.",
+      "Let's meet on the top floor of the building.",
+      "Give me every single spreadsheet formula.",
+      "This project is top-secret."
+    ],
+    "answer": 0
+  },
+  {
+    "jargon": "Fast-paced, dynamic environment.",
+    "options": [
+      "We have treadmill desks in the office.",
+      "Chronic understaffing and constantly changing deadlines.",
+      "Everyone finishes their work by 4 PM.",
+      "A calm, predictable workflow."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "I'll give you 5 minutes back in your day.",
+    "options": [
+      "I am a benevolent god; worship me for ending this meeting at 2:55.",
+      "You can leave work 5 minutes early today.",
+      "We are cancelling all meetings for the week.",
+      "I accidentally booked the wrong time zone."
+    ],
+    "answer": 0
+  },
+  {
+    "jargon": "Let's socialize this deck.",
+    "options": [
+      "Let's throw a party on the office patio.",
+      "Let's show these slides to 12 people so they can ruin them with comments.",
+      "Post our confidential financials on Instagram.",
+      "Delete the presentation immediately."
+    ],
+    "answer": 1
+  },
+  {
+    "jargon": "Happy to discuss further!",
+    "options": [
+      "Please don't reply. Let this thread die.",
+      "I'm genuinely excited to hop on a 2-hour call!",
+      "Let's debate this over dinner.",
+      "I have 40 more slides ready to share."
+    ],
+    "answer": 0
+  },
+  {
+    "jargon": "Let's shift the paradigm.",
+    "options": [
+      "We're changing the font color on the logo.",
+      "We're actually inventing a revolutionary new industry.",
+      "Let's rearrange the desks.",
+      "We're switching from Slack to carrier pigeons."
+    ],
+    "answer": 0
+  },
+  {
+    "jargon": "Can you share your screen?",
+    "options": [
+      "Time to frantically close 47 embarrassing tabs and Slack DMs.",
+      "Let's watch a movie together.",
+      "Your monitor is too small.",
+      "I want to admire your desktop wallpaper."
+    ],
+    "answer": 0
+  }
+]
